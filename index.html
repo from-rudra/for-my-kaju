@@ -1,0 +1,66 @@
+﻿<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#fff6f1">
+    <title>A little note for you</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/config.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <section class="welcome" id="welcome"><span class="orbit orbit-one">✦</span><span
+                class="orbit orbit-two">♡</span>
+            <p class="eyebrow">A little something, just for you</p>
+            <h1>Hey, <span data-name></span><span class="period">.</span></h1>
+            <p class="intro" data-welcome></p>
+            <form id="login-form" class="login" autocomplete="off"><label for="username">The username is same as your
+                    username on the platform that blessed me with you.</label>
+                <div class="login-row"><input id="username" name="username" placeholder="Username" required
+                        autocomplete="username"><input id="password" name="password" type="password"
+                        placeholder="Password" required autocomplete="current-password"><button class="button"
+                        type="submit">Open note ↗</button></div>
+                <p class="login-hint">Your password is a dryfruit similar to your name with a single 'a' which I'll be
+                    calling you from now on.</p>
+                <p id="login-error" class="error" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+        <div id="locked-content" class="locked" hidden>
+            <section class="note section" id="note">
+                <div class="paper">
+                    <p class="eyebrow">A note from <span data-sender></span></p>
+                    <h2 data-apology-heading></h2>
+                    <p class="letter" data-apology></p>
+                    <p class="signature">With care, <span data-sender></span></p>
+                </div>
+            </section>
+            <section class="appreciation section">
+                <p class="eyebrow">A few things worth saying</p>
+                <h2>Little reminders <span>♡</span></h2>
+                <div class="notes" id="notes"></div>
+                <p class="closing" data-closing></p><button class="button button-light" id="heart-button"
+                    type="button">Send a little heart ♡</button>
+                <p id="heart-message" class="heart-message" aria-live="polite"></p>
+            </section>
+            <section class="playlist section">
+                <p class="eyebrow">In my absence, you could always come here to listen these and feel me there with you. You can add this to your Spotify too!</p>
+                <h2>Tunes curated specially for you. Hope you like it 🤞</h2>
+                <div id="playlist-content" class="playlist-frame"></div>
+            </section>
+            <section class="photos section">
+                <p class="eyebrow">A few little moments</p>
+                <h2>How beautiful you look, these images can't do justice to that but still, these are love.</h2>
+                <div id="photo-gallery" class="photo-gallery"></div>
+                <p class="photo-hint">🫶 You are my "Dream Come True" 🫶<code></code>
+                    <code></code></p>
+            </section>
+        </div>
+    </main>
+    <footer>Made with a little extra thought ✦</footer>
+</body>
+
+</html>
